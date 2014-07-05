@@ -13,5 +13,5 @@ my port| 2 (unsigned short)|59558
 
 What|Command (1 byte)| content (cnt bytes)| example/description
 ---|---|---|---
-|0||not set - reserved
+-|0||not set - reserved
 get PeerList|1|0|request peerlist
