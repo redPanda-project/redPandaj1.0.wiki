@@ -17,3 +17,5 @@ What|Command (1 byte)| content (cnt bytes)| example/description
 get PeerList|1|0|request peerlist
 peerlist|2|-|peerlist content:<br> 1. byte: count IPv4 addresses<br> 2. byte: count IPv6 addresses<br> IPv4: 4 + 2 bytes (ip blocks + port)<br>IPv6: currently realised via hack (see byte 10)
 sync messages|3|-|1. Timestamp to max from both sides since when to sync. If equals to -1, means full sync. (1 long)<br> 2. Count on how much public addresses will follow. If equals to 0, means all addresses. (1 byte)<br>3. public address to sync (33 byte each) - replaced by (byte) 60?
+sync back in time|70|8 bytes| timestamp (long) where to start syncing
+back Sync time set|71|8 bytes| timestamp (long) where we fineshed syncing
