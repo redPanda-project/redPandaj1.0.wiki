@@ -1,1 +1,1 @@
-see the install.txt
+see the install.txt: <https://github.com/redPanda-project/redPandaj/blob/master/INSTALL.TXT>
