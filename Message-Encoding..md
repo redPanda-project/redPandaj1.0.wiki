@@ -1,0 +1,20 @@
+### Explanation of public message type. Everyone can read this byte!
+
+
+Byte| Description
+---|---
+1 | stick
+20 | normal text message, delivered message, image message
+51 | control message
+
+stick message has no content!
+
+### Explanation of private message type. Encrypted with private channel key.
+
+
+Byte| Description
+---|---
+0 | text 
+2 | image
+4 | delivered
+10 | control 
