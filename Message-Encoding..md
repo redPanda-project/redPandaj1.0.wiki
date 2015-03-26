@@ -19,3 +19,4 @@ Byte| Description
 2 | image
 4 | delivered
 10 | control 
+11 | network informations
