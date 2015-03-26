@@ -6,6 +6,7 @@ Byte| Description
 1 | stick
 20 | normal text message, delivered message, image message
 51 | control message
+>= 100 | low priority messages
 
 stick message has no content!
 
