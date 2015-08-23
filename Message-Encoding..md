@@ -18,6 +18,7 @@ stick message has no content!
 Byte| Description
 ---|---
 0 | text 
+1 | block
 2 | image
 4 | delivered
 10 | control 
