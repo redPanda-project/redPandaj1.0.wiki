@@ -1,4 +1,4 @@
-## Connection esteblishment
+## Connection establishment
 
 Description|bytes|example
 ---|---|---
