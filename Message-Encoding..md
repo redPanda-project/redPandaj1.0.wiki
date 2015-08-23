@@ -3,6 +3,7 @@
 
 Byte| Description
 ---|---
+0 | block - contains all necessary messages with public type 20 which are older than this message so they can be deleted
 1 | stick
 20 | normal text message, delivered message, information message (will be **deleted** after each block)
 21 | image message (will be **kept** after each block)
