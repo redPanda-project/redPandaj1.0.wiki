@@ -4,7 +4,7 @@
 Byte| Description
 ---|---
 1 | stick
-20 | normal text message, delivered message (will be **deleted** after each block)
+20 | normal text message, delivered message, information message (will be **deleted** after each block)
 21 | image message (will be **kept** after each block)
 51 | control message
 >= 100 | low priority messages
