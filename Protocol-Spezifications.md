@@ -5,7 +5,7 @@ Description|bytes|example
 magic|4|k3gV - fixed
 version|1|(byte) 12
 nonce|8|(long) 3124151
-my port| 2 (unsigned short)|59558 -default port
+my port| 2 (unsigned short)|59558 - default port
 
 
 ## Commands
