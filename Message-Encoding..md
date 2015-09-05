@@ -24,5 +24,5 @@ Byte| Description
 10 | control 
 11 | network informations
 12 | exchange of phone numbers (bundled names with hashes of phone numbers)
-13 | request channel key based on phone number (use identity to identify the person who has to fullfill the request and a part number and max part number. So the new key can be spread over multiple channels and increases the trust level of the channel).
+13 | request channel key based on phone number (use identity to identify the person who has to fulfill the request and a part number and max part number. So the new key can be spread over multiple channels and increases the trust level of the channel).
 14 | response to a channel key request with key bytes and part number (including my identity)
