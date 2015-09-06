@@ -7,5 +7,6 @@ The system described in this section is for exchanging a new channel (including 
 
 ### Linking between identities in redPanda to CIs
 To get a suggestion for a contact which a use has to verify one has to setup his own CIs in redPanda. The verification is necessary because Alice and Bob only want to trust Trent and not the friends of Trent.
+If you add a friend by QR-Code this verification isn't necessary so the CI will be trusted. But if you are invited to a new channel you have to verify every unknown user once by hand.
+If Trent didn't verify Alice and Bob the exchange will not work.
 
-If you add a friend by QR-Code this verification isn't necessary and CI will be trusted. But if you are invited to a new channel you have to verify every unknown user once by hand.
