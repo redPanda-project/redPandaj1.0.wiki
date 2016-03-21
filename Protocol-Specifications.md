@@ -9,13 +9,15 @@ my port| 2 (unsigned short)|59558 - default port
 
 The **nonce** is calculated from the identity of the node.
 
-# Establish a secure connection (This part is currently in discussion between the developer).
+# Establish a secure connection.
+**This part is currently in discussion between the developer**
+
 The main aspects for secure connections to other nodes is to ensure the identity of the communication partner and to encrypt the communication to reduce meta-data leak. Messages are end-to-end encrypted and thus the content can not be leaked if the node communication is insecure in any way.
 
 Identities are an important factor for the network since they are used to trust nodes. This trust is given by my communication partners (see whitepaper for more information).
 
-The encryption of the streams between two nodes is done via AES-256-CBC. Since we do not want to use message authentication for the streams to reduce data usage, we have to choose new keys frequently. Otherwise the private key may be guessed by a man-in-the-middle attack, which can easily be initialized due to our design of the network.
-For the key exchange we use elliptic curve diffie hellman and sign the hole header with our identity which is given by an ECKey (see ECKey class) like in the case of signing messages.
+The encryption of the streams between two nodes is done via **AES-256-CBC**. Since we do not want to use message authentication for the streams to reduce data usage, we have to choose new keys frequently. Otherwise the private key may be guessed by a man-in-the-middle attack, which can easily be initialized due to our design of the network.
+For the key exchange we use **elliptic curve diffie hellman** and sign the hole header with our identity which is given by an ECKey (see ECKey class) like in the case of signing messages.
 
 If we see a nonce we do not know, we request the associated key.
 
