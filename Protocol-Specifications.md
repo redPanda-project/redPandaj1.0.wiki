@@ -10,7 +10,7 @@ my port| 2 (unsigned short)|59558 - default port
 The **nonce** is calculated from the identity of the node.
 
 # Establish a secure connection.
-**This part is currently in discussion between the developer**
+**This part is currently in discussion between the developers.**
 
 The main aspects for secure connections to other nodes is to ensure the identity of the communication partner and to encrypt the communication to reduce meta-data leak. Messages are end-to-end encrypted and thus the content can not be leaked if the node communication is insecure in any way.
 
