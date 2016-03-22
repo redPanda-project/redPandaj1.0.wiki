@@ -24,10 +24,12 @@ If we see a nonce we do not know, we request the associated key.
 Then we can request a public ECDH key for the secured connection.
 The response should contain the following:
 - public ECDH key
+- IP address(es) of node
 - signature (72 bytes)
 
 For every new connection there should be used a newly generated ECDH key-pair. **Maybe** we can only exchange a new key-pair every 20 establishments and use a pre-calculated initial vector if the old key-pair is still valid.
 
+The IP address is required to prevent man-in-the-middle attacks which initialize a connection to interrupt a already established connection. Thus, if the IP is not convenient the connection should be dropped.
 
 ## Commands
 
