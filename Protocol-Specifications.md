@@ -8,6 +8,7 @@ nonce|8|(long) 3124151
 my port| 2 (unsigned short)|59558 - default port
 
 The **nonce** is calculated from the identity of the node.
+This **version** code is for a hard forked protocol version if they get incompatible; nodes can only connect if this version is the same.
 
 # Establish a secure connection.
 **This part is currently in discussion between the developers.**
