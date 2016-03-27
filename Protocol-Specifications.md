@@ -39,8 +39,19 @@ What|Command (1 byte)| content (cnt bytes)| example/description
 ---|---|---|---
 -|0||not set - reserved
 get PeerList|1|0|request peerlist
-peerlist|2|-|peerlist content:<br> 1. byte: count IPv4 addresses<br> 2. byte: count IPv6 addresses<br> IPv4: 4 + 2 bytes (ip blocks + port)<br>IPv6: currently realised via hack (see byte 10)
-sync messages|3|-|1. Timestamp to max from both sides since when to sync. If equals to -1, means full sync. (1 long)<br> 2. Count on how much public addresses will follow. If equals to 0, means all addresses. (1 byte)<br>3. public address to sync (33 byte each) - replaced by (byte) 60?
+peerlist|2|-|Answer of 'get PeerList'; peerlist content:<br> 1. byte: count IPv4 addresses<br> 2. byte: count IPv6 addresses<br> IPv4: 4 + 2 bytes (ip blocks + port)<br>IPv6: currently realized via hack (see byte 10)
+sync messages|3|-|1. Timestamp to max from both sides since when to sync. If equals to -1, means full sync. (1 long)<br> 2. Count of how much public addresses will follow. If equals to 0, means all addresses. (1 byte)<br>3. public address to sync (33 byte each) - replaced by (byte) 60?
+address to id|4|37 bytes| EC public address (33 bytes), id (int = 4 bytes). Links a id to an address (reduces traffic).
+have message|5|-| transfer header of message including message id for imidiate download. Data: pubkey_id_local (int), public_type (1 byte), timestamp (long), nonce (long), messageId (int)
+get message content|6|4 bytes| Requests the message by its header id. Data: messageId (int)
+message content|7|-| Answer of 'get message content'. Data: messageId (int), signature (72 nytes), contentLength (int), content (dynamic)
+control data request|8|0| only the command byte necessary.
+control data|9|-| see code  (will change in future)
+node share|10|-| sizeOfContent (1 byte), String (utf-8) of other redPanda node
+authenticate|51|| will change in future
+authenticate|52|| will change in future
+authenticate|53|| will change in future
+authenticate|55|| will change in future
 add filter channel|60|4 bytes| my internal channel id (int) add to sync, -1 = all channels
 del filter channel|62|4 bytes| my internal channel id (int) remove from sync, (here is -1 != all channels)
 sync back in time|70|8 bytes| timestamp (long) where to start syncing
